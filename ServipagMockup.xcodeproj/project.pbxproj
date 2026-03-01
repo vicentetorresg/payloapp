@@ -22,6 +22,10 @@
 		A0000000000000000000000B /* PaymentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000B /* PaymentView.swift */; };
 		A0000000000000000000000C /* SuccessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000C /* SuccessView.swift */; };
 		A00000000000000000000010 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0000000000000000000000F /* Assets.xcassets */; };
+		A00000000000000000000011 /* servipag-logo-1024.png in Resources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000011 /* servipag-logo-1024.png */; };
+		A00000000000000000000012 /* BrandLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000012 /* BrandLogoView.swift */; };
+		A00000000000000000000013 /* MyAccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000013 /* MyAccountView.swift */; };
+		A00000000000000000000014 /* AddPaymentMethodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B00000000000000000000014 /* AddPaymentMethodView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -42,6 +46,10 @@
 		B0000000000000000000000D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		B0000000000000000000000E /* ServipagMockup.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ServipagMockup.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B0000000000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B00000000000000000000011 /* servipag-logo-1024.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = servipag-logo-1024.png; sourceTree = "<group>"; };
+		B00000000000000000000012 /* BrandLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandLogoView.swift; sourceTree = "<group>"; };
+		B00000000000000000000013 /* MyAccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyAccountView.swift; sourceTree = "<group>"; };
+		B00000000000000000000014 /* AddPaymentMethodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPaymentMethodView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -120,6 +128,9 @@
 				B0000000000000000000000A /* LoginView.swift */,
 				B0000000000000000000000B /* PaymentView.swift */,
 				B0000000000000000000000C /* SuccessView.swift */,
+				B00000000000000000000012 /* BrandLogoView.swift */,
+				B00000000000000000000013 /* MyAccountView.swift */,
+				B00000000000000000000014 /* AddPaymentMethodView.swift */,
 				3A0E915F2F54896500291290 /* AddAccountView.swift */,
 			);
 			path = Views;
@@ -129,6 +140,8 @@
 			isa = PBXGroup;
 			children = (
 				B0000000000000000000000D /* Info.plist */,
+				B0000000000000000000000F /* Assets.xcassets */,
+				B00000000000000000000011 /* servipag-logo-1024.png */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -191,6 +204,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A00000000000000000000010 /* Assets.xcassets in Resources */,
+				A00000000000000000000011 /* servipag-logo-1024.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -215,6 +230,9 @@
 				3A0E915E2F5488DF00291290 /* FintocWebView.swift in Sources */,
 				A0000000000000000000000B /* PaymentView.swift in Sources */,
 				A0000000000000000000000C /* SuccessView.swift in Sources */,
+				A00000000000000000000012 /* BrandLogoView.swift in Sources */,
+				A00000000000000000000013 /* MyAccountView.swift in Sources */,
+				A00000000000000000000014 /* AddPaymentMethodView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

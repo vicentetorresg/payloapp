@@ -8,11 +8,13 @@ struct DashboardView: View {
     var body: some View {
         NavigationStack {
             ZStack {
-                Color(red: 0.95, green: 0.98, blue: 1.0).ignoresSafeArea()
+                Color(red: 0.95, green: 0.99, blue: 0.98).ignoresSafeArea()
 
                 ScrollView {
                     VStack(spacing: 16) {
                         header
+
+                        rewardStrip
 
                         HStack {
                             Text("Cuentas por pagar")
@@ -42,20 +44,12 @@ struct DashboardView: View {
                             }
                         }
                         .padding(.horizontal, 20)
-
-                        if let error = viewModel.paymentError {
-                            Text(error)
-                                .font(.footnote.weight(.medium))
-                                .foregroundStyle(.red)
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                                .padding(.horizontal, 24)
-                        }
                     }
                     .padding(.top, 8)
                     .padding(.bottom, 96)
                 }
             }
-            .navigationTitle("Inicio")
+            .navigationTitle("Paylo")
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) {
                     Button {
@@ -63,10 +57,6 @@ struct DashboardView: View {
                     } label: {
                         Label("Agregar", systemImage: "plus.circle.fill")
                     }
-                }
-
-                ToolbarItem(placement: .topBarTrailing) {
-                    Button("Salir") { viewModel.logout() }
                 }
             }
             .sheet(isPresented: $showAddAccount) {
@@ -83,17 +73,13 @@ struct DashboardView: View {
     private var header: some View {
         VStack(alignment: .leading, spacing: 14) {
             HStack(spacing: 12) {
-                Image("BrandLogo")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: 46, height: 46)
-                    .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+                BrandLogoView(size: 46, cornerRadius: 12)
 
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("Servipag Next")
+                    Text("Paylo")
                         .font(.title2.bold())
                         .foregroundStyle(.white)
-                    Text("Cobros inteligentes para comercio digital")
+                    Text("Tu centro de pagos y recaudacion")
                         .font(.subheadline)
                         .foregroundStyle(.white.opacity(0.9))
                 }
@@ -109,13 +95,29 @@ struct DashboardView: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(
             LinearGradient(
-                colors: [Color(red: 0.02, green: 0.24, blue: 0.48), Color(red: 0.00, green: 0.47, blue: 0.76), Color(red: 0.00, green: 0.72, blue: 0.74)],
+                colors: [Color(red: 0.01, green: 0.23, blue: 0.45), Color(red: 0.00, green: 0.49, blue: 0.66), Color(red: 0.00, green: 0.69, blue: 0.58)],
                 startPoint: .topLeading,
                 endPoint: .bottomTrailing
             )
         )
         .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
-        .shadow(color: .black.opacity(0.2), radius: 22, x: 0, y: 12)
+        .shadow(color: .black.opacity(0.20), radius: 22, x: 0, y: 12)
+        .padding(.horizontal, 20)
+    }
+
+    private var rewardStrip: some View {
+        HStack(spacing: 10) {
+            Image(systemName: "gift.fill")
+                .foregroundStyle(Color(red: 0.00, green: 0.45, blue: 0.69))
+            Text("Llevas \(viewModel.rewards.tickets) tickets para sorteos de viajes y autos")
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(Color(red: 0.00, green: 0.35, blue: 0.48))
+            Spacer()
+        }
+        .padding(.horizontal, 14)
+        .padding(.vertical, 10)
+        .background(Color(red: 0.86, green: 0.98, blue: 0.95))
+        .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
         .padding(.horizontal, 20)
     }
 
@@ -131,10 +133,11 @@ struct DashboardView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
 
             Button {
+                let method = viewModel.defaultInstrument?.kind.paymentMethod ?? .creditCard
                 Task {
                     await viewModel.processBulkPayment(
                         accounts: Array(selectedAccounts),
-                        method: .creditCard,
+                        method: method,
                         gateway: .fintoc
                     )
                     selectedAccounts.removeAll()
@@ -152,7 +155,7 @@ struct DashboardView: View {
                 }
             }
             .buttonStyle(.borderedProminent)
-            .tint(Color(red: 0.00, green: 0.47, blue: 0.76))
+            .tint(Color(red: 0.00, green: 0.54, blue: 0.61))
             .disabled(selectedAccounts.isEmpty || viewModel.isLoading)
         }
         .padding(.horizontal, 16)

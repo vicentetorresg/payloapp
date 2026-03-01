@@ -6,12 +6,23 @@ struct ContentView: View {
     var body: some View {
         Group {
             if viewModel.isAuthenticated {
-                DashboardView()
+                TabView {
+                    DashboardView()
+                        .tabItem {
+                            Label("Inicio", systemImage: "house.fill")
+                        }
+
+                    MyAccountView()
+                        .tabItem {
+                            Label("Mi cuenta", systemImage: "person.crop.circle.fill")
+                        }
+                }
+                .tint(Color(red: 0.00, green: 0.56, blue: 0.67))
             } else {
                 LoginView()
             }
         }
-        .animation(.easeInOut(duration: 0.3), value: viewModel.isAuthenticated)
+        .animation(.easeInOut(duration: 0.28), value: viewModel.isAuthenticated)
         .sheet(item: $viewModel.selectedAccount) { account in
             PaymentView(account: account)
                 .environmentObject(viewModel)

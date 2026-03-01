@@ -6,18 +6,19 @@ struct PaymentView: View {
 
     let account: BillAccount
 
-    @State private var selectedMethod: PaymentMethod = .creditCard
     @State private var selectedGateway: PaymentGateway = .fintoc
     @State private var amountText: String = ""
+    @State private var selectedInstrumentID: UUID?
 
     var body: some View {
         NavigationStack {
             ZStack {
-                Color(red: 0.95, green: 0.98, blue: 1.0).ignoresSafeArea()
+                Color(red: 0.95, green: 0.99, blue: 0.98).ignoresSafeArea()
 
                 ScrollView {
                     VStack(spacing: 16) {
                         summaryCard
+                        instrumentCard
                         configCard
                         payButton
                     }
@@ -32,6 +33,7 @@ struct PaymentView: View {
             }
             .onAppear {
                 amountText = NSDecimalNumber(decimal: account.amount).stringValue
+                selectedInstrumentID = viewModel.defaultInstrument?.id
             }
         }
     }
@@ -54,7 +56,36 @@ struct PaymentView: View {
             }
         }
         .padding(18)
-        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(.white)
+        .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+        .shadow(color: .black.opacity(0.08), radius: 16, x: 0, y: 10)
+    }
+
+    private var instrumentCard: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("Medio de pago")
+                .font(.headline)
+
+            if viewModel.paymentInstruments.isEmpty {
+                Text("No tienes medios de pago. Agrega uno en Mi cuenta.")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+            } else {
+                Picker("Medio", selection: $selectedInstrumentID) {
+                    ForEach(viewModel.paymentInstruments) { instrument in
+                        Text("\(instrument.alias) · \(instrument.maskedNumber)")
+                            .tag(Optional(instrument.id))
+                    }
+                }
+            }
+
+            if let instrument = selectedInstrument {
+                Text("Tipo: \(instrument.kind.title) | Marca: \(instrument.provider)")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+            }
+        }
+        .padding(18)
         .background(.white)
         .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
         .shadow(color: .black.opacity(0.08), radius: 16, x: 0, y: 10)
@@ -62,15 +93,8 @@ struct PaymentView: View {
 
     private var configCard: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("Metodo y pasarela")
+            Text("Configuracion")
                 .font(.headline)
-
-            Picker("Tipo", selection: $selectedMethod) {
-                ForEach(PaymentMethod.allCases) { method in
-                    Text(method.title).tag(method)
-                }
-            }
-            .pickerStyle(.segmented)
 
             Picker("Pasarela", selection: $selectedGateway) {
                 ForEach(PaymentGateway.allCases) { gateway in
@@ -102,7 +126,7 @@ struct PaymentView: View {
                 await viewModel.processPayment(
                     account: account,
                     amount: currentAmount,
-                    method: selectedMethod,
+                    method: selectedInstrument?.kind.paymentMethod ?? .creditCard,
                     gateway: selectedGateway
                 )
             }
@@ -119,8 +143,13 @@ struct PaymentView: View {
             }
         }
         .buttonStyle(.borderedProminent)
-        .tint(Color(red: 0.00, green: 0.47, blue: 0.76))
-        .disabled(viewModel.isLoading)
+        .tint(Color(red: 0.00, green: 0.54, blue: 0.61))
+        .disabled(viewModel.isLoading || selectedInstrument == nil)
+    }
+
+    private var selectedInstrument: PaymentInstrument? {
+        guard let selectedInstrumentID else { return nil }
+        return viewModel.paymentInstruments.first(where: { $0.id == selectedInstrumentID })
     }
 
     private var currentAmount: Decimal {

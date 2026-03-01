@@ -8,18 +8,14 @@ struct SuccessView: View {
     var body: some View {
         ZStack {
             LinearGradient(
-                colors: [Color(red: 0.02, green: 0.29, blue: 0.45), Color(red: 0.01, green: 0.62, blue: 0.58)],
+                colors: [Color(red: 0.01, green: 0.27, blue: 0.39), Color(red: 0.00, green: 0.61, blue: 0.58)],
                 startPoint: .topLeading,
                 endPoint: .bottomTrailing
             )
             .ignoresSafeArea()
 
             VStack(spacing: 18) {
-                Image("BrandLogo")
-                    .resizable()
-                    .scaledToFit()
-                    .frame(width: 76, height: 76)
-                    .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
+                BrandLogoView(size: 76, cornerRadius: 20)
 
                 Text("Pago exitoso")
                     .font(.largeTitle.bold())
@@ -36,6 +32,12 @@ struct SuccessView: View {
                     Text("Comprobante: \(receipt.receiptCode)")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
+
+                    if let rewardEvent = viewModel.latestRewardEvent {
+                        Text(rewardEvent.message)
+                            .font(.footnote.weight(.semibold))
+                            .foregroundStyle(Color(red: 0.01, green: 0.45, blue: 0.58))
+                    }
                 }
                 .padding(20)
                 .frame(maxWidth: .infinity)
@@ -52,7 +54,7 @@ struct SuccessView: View {
                 }
                 .buttonStyle(.borderedProminent)
                 .tint(.white)
-                .foregroundStyle(Color(red: 0.02, green: 0.50, blue: 0.40))
+                .foregroundStyle(Color(red: 0.02, green: 0.46, blue: 0.40))
             }
             .padding(24)
         }
