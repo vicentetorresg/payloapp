@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Servipag Next - Demo</title>
+    <meta name="description" content="Demo cloud de Servipag Next para recaudacion digital." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg-1: #04162d;
+        --bg-2: #0b3d66;
+        --bg-3: #0f8a84;
+        --card: #ffffff;
+        --ink: #102037;
+        --muted: #667b8f;
+        --accent: #0a8fdf;
+        --accent-2: #00bfa5;
+        --danger: #d9405f;
+        --ok: #0a8a5e;
+      }
+
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Manrope", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(1200px 500px at -10% -10%, #1da7ff55 0%, transparent 60%),
+          radial-gradient(900px 500px at 110% 10%, #2affcf33 0%, transparent 60%),
+          linear-gradient(140deg, var(--bg-1), var(--bg-2) 45%, var(--bg-3));
+        padding: 24px;
+      }
+
+      .shell {
+        max-width: 980px;
+        margin: 0 auto;
+        display: grid;
+        gap: 16px;
+      }
+
+      .top {
+        color: #e7f6ff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .badge {
+        background: #ffffff22;
+        border: 1px solid #ffffff33;
+        color: #fff;
+        border-radius: 999px;
+        padding: 8px 12px;
+        font-size: 12px;
+        font-weight: 700;
+      }
+
+      .card {
+        background: var(--card);
+        border-radius: 22px;
+        box-shadow: 0 20px 50px #00122945;
+      }
+
+      .pane { padding: 26px; }
+      .hidden { display: none !important; }
+
+      .login h1 {
+        margin: 0;
+        font-size: 34px;
+        line-height: 1.08;
+      }
+      .sub { color: var(--muted); margin-top: 8px; }
+      .row { display: grid; gap: 10px; margin-top: 18px; }
+      input, select, button {
+        width: 100%; border-radius: 14px; border: 1px solid #dbe5ef; padding: 13px 14px;
+        font: inherit;
+      }
+      button {
+        background: linear-gradient(120deg, var(--accent), #0ea5d9);
+        color: #fff; border: 0; font-weight: 700; cursor: pointer;
+      }
+      .btn-soft {
+        background: #f1f8fe;
+        color: var(--accent);
+        border: 1px solid #cae8ff;
+      }
+      .msg { font-size: 13px; margin-top: 8px; color: var(--danger); min-height: 18px; }
+
+      .layout {
+        display: grid;
+        grid-template-columns: 1.2fr 0.9fr;
+        gap: 16px;
+      }
+
+      .hero {
+        background: linear-gradient(130deg, #094670, #0a8cb1);
+        color: #fff;
+        border-radius: 18px;
+        padding: 18px;
+        margin-bottom: 14px;
+      }
+      .hero h2 { margin: 0; font-size: 22px; }
+      .hero p { margin: 6px 0 0; color: #e9f8ff; }
+
+      .account {
+        border: 1px solid #e2ebf2;
+        border-radius: 16px;
+        padding: 14px;
+        margin-top: 10px;
+      }
+      .account-top {
+        display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      }
+      .amount { color: #0b75be; font-weight: 800; }
+      .meta { color: var(--muted); font-size: 13px; margin-top: 6px; }
+      .pay-btn { margin-top: 10px; padding: 10px; border-radius: 12px; }
+
+      .right h3 { margin: 0 0 10px; }
+      .small { font-size: 13px; color: var(--muted); }
+
+      .receipt {
+        border: 1px solid #d8eee7;
+        border-radius: 16px;
+        background: #effcf6;
+        padding: 12px;
+        color: var(--ok);
+        margin-top: 12px;
+      }
+
+      @media (max-width: 900px) {
+        .layout { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <div class="top">
+        <div>
+          <strong>Servipag Next</strong>
+          <div style="font-size: 12px; opacity: 0.85">Demo cloud para recaudacion digital</div>
+        </div>
+        <div class="badge">Live Demo</div>
+      </div>
+
+      <section id="loginView" class="card pane login">
+        <h1>Recaudacion digital para comercios</h1>
+        <p class="sub">Experiencia moderna para pagos de cuentas con TC/TD y pasarela tipo Fintoc.</p>
+        <div class="row">
+          <input id="passwordInput" type="password" placeholder="Clave demo (1234)" />
+          <button id="passBtn">Ingresar con clave</button>
+          <button id="faceBtn" class="btn-soft">Ingresar con Face ID (simulado)</button>
+          <div id="loginMsg" class="msg"></div>
+        </div>
+      </section>
+
+      <section id="appView" class="hidden">
+        <div class="layout">
+          <div class="card pane">
+            <div class="hero">
+              <h2>Todo en una sola app</h2>
+              <p id="totalText">Total pendiente: $0</p>
+            </div>
+            <div id="accountsList"></div>
+          </div>
+
+          <div class="card pane right">
+            <h3>Procesar pago</h3>
+            <p class="small" id="selectedAccount">Selecciona una cuenta para pagar</p>
+            <div class="row">
+              <label class="small">Monto</label>
+              <input id="amountInput" type="number" min="1" />
+
+              <label class="small">Metodo</label>
+              <select id="methodSelect">
+                <option value="TC">Tarjeta de Credito (TC)</option>
+                <option value="TD">Tarjeta de Debito (TD)</option>
+              </select>
+
+              <label class="small">Pasarela</label>
+              <select id="gatewaySelect">
+                <option value="Fintoc">Fintoc</option>
+                <option value="DemoPay">DemoPay</option>
+              </select>
+
+              <button id="payBtn">Pagar ahora</button>
+              <div id="payMsg" class="msg"></div>
+            </div>
+            <div id="receipt" class="receipt hidden"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      const accounts = [
+        { provider: "MetroGAS", account: "921-45-8877", amount: 38640, category: "Gas" },
+        { provider: "Enel", account: "88212013", amount: 52110, category: "Electricidad" },
+        { provider: "TAG", account: "PAT-HJTR22", amount: 17090, category: "Autopista" },
+        { provider: "Entel", account: "+56 9 6641 2211", amount: 28990, category: "Telefonia" },
+        { provider: "Aguas Andinas", account: "55447090", amount: 24950, category: "Agua" }
+      ];
+
+      let selected = null;
+
+      const loginView = document.getElementById("loginView");
+      const appView = document.getElementById("appView");
+      const loginMsg = document.getElementById("loginMsg");
+      const payMsg = document.getElementById("payMsg");
+      const receipt = document.getElementById("receipt");
+
+      const clp = (n) => new Intl.NumberFormat("es-CL", { style: "currency", currency: "CLP", maximumFractionDigits: 0 }).format(n);
+
+      function renderAccounts() {
+        const root = document.getElementById("accountsList");
+        const total = accounts.reduce((acc, a) => acc + a.amount, 0);
+        document.getElementById("totalText").textContent = `Total pendiente: ${clp(total)}`;
+        root.innerHTML = "";
+
+        accounts.forEach((a, i) => {
+          const div = document.createElement("div");
+          div.className = "account";
+          div.innerHTML = `
+            <div class="account-top">
+              <div>
+                <strong>${a.provider}</strong>
+                <div class="meta">${a.category} | Cuenta ${a.account}</div>
+              </div>
+              <div class="amount">${clp(a.amount)}</div>
+            </div>
+            <button class="pay-btn" data-i="${i}">Pagar esta cuenta</button>
+          `;
+          root.appendChild(div);
+        });
+
+        root.querySelectorAll("button").forEach((b) => {
+          b.addEventListener("click", () => {
+            const a = accounts[Number(b.dataset.i)];
+            selected = a;
+            document.getElementById("selectedAccount").textContent = `${a.provider} - ${a.account}`;
+            document.getElementById("amountInput").value = a.amount;
+            payMsg.textContent = "";
+          });
+        });
+      }
+
+      function loginOk() {
+        loginView.classList.add("hidden");
+        appView.classList.remove("hidden");
+        renderAccounts();
+      }
+
+      document.getElementById("passBtn").addEventListener("click", () => {
+        const pass = document.getElementById("passwordInput").value;
+        if (pass === "1234") {
+          loginMsg.textContent = "";
+          loginOk();
+          return;
+        }
+        loginMsg.textContent = "Clave incorrecta. Usa 1234.";
+      });
+
+      document.getElementById("faceBtn").addEventListener("click", () => {
+        loginMsg.textContent = "Face ID simulado: acceso concedido.";
+        setTimeout(loginOk, 400);
+      });
+
+      document.getElementById("payBtn").addEventListener("click", () => {
+        if (!selected) {
+          payMsg.textContent = "Primero selecciona una cuenta.";
+          return;
+        }
+
+        const amount = Number(document.getElementById("amountInput").value);
+        const method = document.getElementById("methodSelect").value;
+        const gateway = document.getElementById("gatewaySelect").value;
+
+        if (!Number.isFinite(amount) || amount <= 0) {
+          payMsg.textContent = "Monto invalido.";
+          return;
+        }
+
+        payMsg.textContent = "Procesando pago...";
+        receipt.classList.add("hidden");
+
+        setTimeout(() => {
+          const code = `SVP-${Math.random().toString(36).slice(2, 10).toUpperCase()}`;
+          payMsg.textContent = "";
+          receipt.innerHTML = `<strong>Pago exitoso</strong><br>${selected.provider} | ${clp(amount)}<br>Metodo: ${method} | Pasarela: ${gateway}<br>Comprobante: ${code}`;
+          receipt.classList.remove("hidden");
+        }, 900);
+      });
+    </script>
+  </body>
+</html>

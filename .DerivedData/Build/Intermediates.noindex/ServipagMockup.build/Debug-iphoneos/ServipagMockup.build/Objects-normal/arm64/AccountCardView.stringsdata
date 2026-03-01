@@ -1,0 +1,32 @@
+{
+  "source": "/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/AccountCardView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Cuenta: %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "Vence: %@",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "Pagar ahora",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 43
+        }
+      }
+    ]
+  },
+  "version": 1
+}

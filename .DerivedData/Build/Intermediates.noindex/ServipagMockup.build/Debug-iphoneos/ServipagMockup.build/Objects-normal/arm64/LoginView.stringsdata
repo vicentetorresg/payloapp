@@ -1,0 +1,64 @@
+{
+  "source": "/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/LoginView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Demo: usa clave 1234 o Face ID",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 120
+        }
+      },
+      {
+        "comment": "",
+        "key": "Paga servicios en segundos con una experiencia premium.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Servipag Next",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 43
+        }
+      },
+      {
+        "comment": "",
+        "key": "Recaudacion digital para la nueva banca",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 46
+        }
+      },
+      {
+        "comment": "",
+        "key": "Clave",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 73
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ingresar con Face ID",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 63
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ingresar con clave",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 88
+        }
+      }
+    ]
+  },
+  "version": 1
+}

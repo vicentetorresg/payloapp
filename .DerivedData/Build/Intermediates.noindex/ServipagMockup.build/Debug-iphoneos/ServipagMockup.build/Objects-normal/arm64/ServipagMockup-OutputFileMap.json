@@ -1,0 +1,149 @@
+{
+  "" : {
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockup-primary.dia",
+    "emit-module-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockup-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockup-primary-emit-module.dia",
+    "pch" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockup-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockup-primary.swiftdeps"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/ContentView.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/FintocWebView.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/FintocWebView.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/FintocWebView.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/FintocWebView.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/FintocWebView.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/FintocWebView.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/FintocWebView.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/FintocWebView.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/FintocWebView~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Models/BillAccount.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/BillAccount.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/BillAccount.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/BillAccount.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/BillAccount.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/BillAccount.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/BillAccount.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/BillAccount.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/BillAccount~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Models/PaymentModels.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentModels.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentModels.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentModels.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentModels.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentModels.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentModels.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentModels.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentModels~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Services/AuthService.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AuthService.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AuthService.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AuthService.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AuthService.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AuthService.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AuthService.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AuthService.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AuthService~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Services/PaymentService.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentService.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentService.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentService.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentService.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentService.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentService.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentService.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentService~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/ServipagMockupApp.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockupApp.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockupApp.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockupApp.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockupApp.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockupApp.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockupApp.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockupApp.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/ServipagMockupApp~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/ViewModels/AppViewModel.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AppViewModel.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AppViewModel.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AppViewModel.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AppViewModel.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AppViewModel.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AppViewModel.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AppViewModel.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AppViewModel~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/AccountCardView.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AccountCardView.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AccountCardView.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AccountCardView.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AccountCardView.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AccountCardView.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AccountCardView.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AccountCardView.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AccountCardView~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/AddAccountView.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AddAccountView.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AddAccountView.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AddAccountView.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AddAccountView.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AddAccountView.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AddAccountView.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AddAccountView.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/AddAccountView~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/DashboardView.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/DashboardView.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/DashboardView.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/DashboardView.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/DashboardView.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/DashboardView.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/DashboardView.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/DashboardView.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/DashboardView~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/LoginView.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/LoginView.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/LoginView.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/LoginView.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/LoginView.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/LoginView.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/LoginView.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/LoginView.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/LoginView~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/PaymentView.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentView.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentView.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentView.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentView.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentView.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentView.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentView.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/PaymentView~partial.swiftmodule"
+  },
+  "/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/SuccessView.swift" : {
+    "const-values" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/SuccessView.swiftconstvalues",
+    "dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/SuccessView.d",
+    "diagnostics" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/SuccessView.dia",
+    "index-unit-output-path" : "/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/SuccessView.o",
+    "llvm-bc" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/SuccessView.bc",
+    "object" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/SuccessView.o",
+    "swift-dependencies" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/SuccessView.swiftdeps",
+    "swiftmodule" : "/Users/vicentetorres/Documents/servipag/.DerivedData/Build/Intermediates.noindex/ServipagMockup.build/Debug-iphoneos/ServipagMockup.build/Objects-normal/arm64/SuccessView~partial.swiftmodule"
+  }
+}

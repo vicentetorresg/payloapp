@@ -1,0 +1,14 @@
+/Users/vicentetorres/Documents/servipag/ServipagMockup/ServipagMockupApp.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/ContentView.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Models/BillAccount.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Models/PaymentModels.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Services/AuthService.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Services/PaymentService.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/AddAccountView.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/ViewModels/AppViewModel.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/AccountCardView.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/DashboardView.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/LoginView.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/FintocWebView.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/PaymentView.swift
+/Users/vicentetorres/Documents/servipag/ServipagMockup/Views/SuccessView.swift
