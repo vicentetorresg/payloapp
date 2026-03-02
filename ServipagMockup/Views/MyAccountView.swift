@@ -4,11 +4,17 @@ struct MyAccountView: View {
     @EnvironmentObject private var viewModel: AppViewModel
     @State private var showAddPaymentMethod = false
 
+    let onGoHome: () -> Void
+
     private let rafflePrizes = [
         "2 viajes all inclusive a Brasil",
         "1 auto urbano 0km",
         "10 giftcards de $250.000"
     ]
+
+    init(onGoHome: @escaping () -> Void = {}) {
+        self.onGoHome = onGoHome
+    }
 
     var body: some View {
         NavigationStack {
@@ -31,6 +37,11 @@ struct MyAccountView: View {
             }
             .navigationTitle("Mi cuenta")
             .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button("Inicio") {
+                        onGoHome()
+                    }
+                }
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("Salir") {
                         viewModel.logout()
