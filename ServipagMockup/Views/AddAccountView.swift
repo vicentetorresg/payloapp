@@ -3,7 +3,23 @@ import SwiftUI
 struct AddAccountView: View {
     @Environment(\.dismiss) private var dismiss
 
-    @State private var providerName: String = ""
+    private let availableProviders: [String] = [
+        "Aguas Andinas",
+        "Claro",
+        "CGE",
+        "DirecTV",
+        "Enel",
+        "Entel",
+        "Lipigas",
+        "MetroGAS",
+        "Movistar",
+        "Mundo Pacifico",
+        "TAG",
+        "VTR",
+        "WOM"
+    ]
+
+    @State private var providerName: String = "Enel"
     @State private var accountNumber: String = ""
     @State private var amountText: String = ""
     @State private var dueDate: Date = Calendar.current.date(byAdding: .day, value: 7, to: Date()) ?? Date()
@@ -15,7 +31,13 @@ struct AddAccountView: View {
         NavigationStack {
             Form {
                 Section("Proveedor") {
-                    TextField("Nombre del proveedor", text: $providerName)
+                    Picker("Comercio", selection: $providerName) {
+                        ForEach(availableProviders, id: \.self) { provider in
+                            Text(provider).tag(provider)
+                        }
+                    }
+                    .pickerStyle(.menu)
+
                     TextField("Numero de cuenta", text: $accountNumber)
                 }
 
