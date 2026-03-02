@@ -62,5 +62,9 @@ struct AccountCardView: View {
                 .stroke(isSelected ? Color(red: 0.00, green: 0.68, blue: 0.74) : Color.black.opacity(0.06), lineWidth: isSelected ? 2 : 1)
         )
         .shadow(color: .black.opacity(0.08), radius: 18, x: 0, y: 10)
+        .contentShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+        .onTapGesture {
+            onToggleSelect()
+        }
     }
 }
