@@ -1,5 +1,18 @@
 import Foundation
 
+func formatCLP(_ amount: Decimal) -> String {
+    let formatter = NumberFormatter()
+    formatter.numberStyle = .currency
+    formatter.currencyCode = "CLP"
+    formatter.locale = Locale(identifier: "es_CL")
+    formatter.maximumFractionDigits = 0
+
+    let raw = formatter.string(from: amount as NSDecimalNumber) ?? "$0"
+    return raw
+        .replacingOccurrences(of: "\u{00A0}", with: "")
+        .replacingOccurrences(of: " ", with: "")
+}
+
 struct BillAccount: Identifiable, Hashable {
     let id = UUID()
     let providerName: String
@@ -9,11 +22,7 @@ struct BillAccount: Identifiable, Hashable {
     let category: String
 
     var formattedAmount: String {
-        let formatter = NumberFormatter()
-        formatter.numberStyle = .currency
-        formatter.currencyCode = "CLP"
-        formatter.maximumFractionDigits = 0
-        return formatter.string(from: amount as NSDecimalNumber) ?? "$0"
+        formatCLP(amount)
     }
 
     var dueDateText: String {

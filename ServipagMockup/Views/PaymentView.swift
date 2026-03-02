@@ -7,7 +7,6 @@ struct PaymentView: View {
     let account: BillAccount
 
     @State private var selectedGateway: PaymentGateway = .fintoc
-    @State private var amountText: String = ""
     @State private var selectedInstrumentID: UUID?
 
     var body: some View {
@@ -32,7 +31,6 @@ struct PaymentView: View {
                 }
             }
             .onAppear {
-                amountText = NSDecimalNumber(decimal: account.amount).stringValue
                 selectedInstrumentID = viewModel.defaultInstrument?.id
             }
         }
@@ -50,7 +48,7 @@ struct PaymentView: View {
                 Text("Monto")
                     .font(.subheadline.weight(.medium))
                 Spacer()
-                Text(account.formattedAmount)
+                Text(formatCLP(account.amount))
                     .font(.title3.bold())
                     .foregroundStyle(Color(red: 0.00, green: 0.42, blue: 0.70))
             }
@@ -102,11 +100,17 @@ struct PaymentView: View {
                 }
             }
 
-            TextField("Monto a pagar", text: $amountText)
-                .keyboardType(.numberPad)
-                .padding(12)
-                .background(Color(red: 0.95, green: 0.98, blue: 1.0))
-                .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
+            HStack {
+                Text("Monto total")
+                    .font(.subheadline.weight(.medium))
+                Spacer()
+                Text(formatCLP(account.amount))
+                    .font(.subheadline.bold())
+                    .foregroundStyle(Color(red: 0.00, green: 0.42, blue: 0.70))
+            }
+            .padding(12)
+            .background(Color(red: 0.95, green: 0.98, blue: 1.0))
+            .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
 
             if let error = viewModel.paymentError {
                 Text(error)
@@ -125,7 +129,7 @@ struct PaymentView: View {
             Task {
                 await viewModel.processPayment(
                     account: account,
-                    amount: currentAmount,
+                    amount: account.amount,
                     method: selectedInstrument?.kind.paymentMethod ?? .creditCard,
                     gateway: selectedGateway
                 )
@@ -150,9 +154,5 @@ struct PaymentView: View {
     private var selectedInstrument: PaymentInstrument? {
         guard let selectedInstrumentID else { return nil }
         return viewModel.paymentInstruments.first(where: { $0.id == selectedInstrumentID })
-    }
-
-    private var currentAmount: Decimal {
-        Decimal(string: amountText.replacingOccurrences(of: ",", with: "")) ?? account.amount
     }
 }

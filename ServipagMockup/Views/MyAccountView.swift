@@ -139,7 +139,7 @@ struct MyAccountView: View {
             HStack {
                 stat(title: "Tickets", value: "\(viewModel.rewards.tickets)")
                 stat(title: "Pagos", value: "\(viewModel.rewards.completedPayments)")
-                stat(title: "Acumulado", value: formatCLP(viewModel.rewards.totalPaid))
+                stat(title: "Acumulado", value: formatCLPDisplay(viewModel.rewards.totalPaid))
             }
 
             VStack(alignment: .leading, spacing: 6) {
@@ -198,11 +198,7 @@ struct MyAccountView: View {
         .frame(maxWidth: .infinity, alignment: .leading)
     }
 
-    private func formatCLP(_ amount: Decimal) -> String {
-        let formatter = NumberFormatter()
-        formatter.numberStyle = .currency
-        formatter.currencyCode = "CLP"
-        formatter.maximumFractionDigits = 0
-        return formatter.string(from: amount as NSDecimalNumber) ?? "$0"
+    private func formatCLPDisplay(_ amount: Decimal) -> String {
+        formatCLP(amount)
     }
 }

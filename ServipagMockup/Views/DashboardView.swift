@@ -192,12 +192,8 @@ struct DashboardView: View {
     }
 
     private var totalAmount: String {
-        let total = viewModel.accounts.reduce(Decimal.zero) { $0 + $1.amount }
-        let formatter = NumberFormatter()
-        formatter.numberStyle = .currency
-        formatter.currencyCode = "CLP"
-        formatter.maximumFractionDigits = 0
-        return formatter.string(from: total as NSDecimalNumber) ?? "$0"
+        let total = viewModel.accounts.reduce(Decimal.zero) { partial, account in partial + account.amount }
+        return formatCLP(total)
     }
 
     private var selectedTotal: Decimal {
@@ -205,10 +201,6 @@ struct DashboardView: View {
     }
 
     private var selectedTotalFormatted: String {
-        let formatter = NumberFormatter()
-        formatter.numberStyle = .currency
-        formatter.currencyCode = "CLP"
-        formatter.maximumFractionDigits = 0
-        return formatter.string(from: selectedTotal as NSDecimalNumber) ?? "$0"
+        formatCLP(selectedTotal)
     }
 }
